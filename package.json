@@ -1,0 +1,14 @@
+{
+  "name": "frankenstein-serial-autopsy",
+  "version": "1.0.0",
+  "description": "Web Serial + binary protocol parser + anomaly detector + AI/MCP diagnosis for embedded debugging. Kiroween 2026 — Frankenstein category.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "test": "node --test tests/*.test.js",
+    "test:quick": "PBT_RUNS=200 node --test tests/*.test.js",
+    "mcp": "node mcp/server.js"
+  },
+  "engines": { "node": ">=18" }
+}
